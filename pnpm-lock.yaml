@@ -268,8 +268,8 @@ importers:
   plugins/qrcodes:
     dependencies:
       '@forward-software/qrcodets':
-        specifier: ^1.0.5
-        version: 1.0.5
+        specifier: ^1.0.6
+        version: 1.0.6
     devDependencies:
       '@babel/core':
         specifier: 'catalog:'
@@ -843,8 +843,8 @@ packages:
     resolution: {integrity: sha512-mhkINmhKZEvtLntIA9t/ZT1x+1ESsywcPqoJz8gYfJLyn7R4MPiJrXTWb0u6dC0l3ztVmZTUirvs6GpIRq1StQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@forward-software/qrcodets@1.0.5':
-    resolution: {integrity: sha512-6zWMJNxUv7N1/g2mSWO72Gq03tz0Xi95E8VYvxSzbCyIRog5znNpv9hYp7zkMRU4/7M5XulxmfFh3PMwD2fLZw==}
+  '@forward-software/qrcodets@1.0.6':
+    resolution: {integrity: sha512-AlIuPREeNk9ofi7rq3W5/18WMpzPwajm6Lp+e934DO/4A40VaDc/xEvHVddz/8PRl68gKotvH0FzaZ/kSSckoQ==}
 
   '@gulpjs/messages@1.1.0':
     resolution: {integrity: sha512-Ys9sazDatyTgZVb4xPlDufLweJ/Os2uHWOv+Caxvy2O85JcnT4M3vc73bi8pdLWlv3fdWQz3pdI9tVwo8rQQSg==}
@@ -2518,7 +2518,7 @@ snapshots:
       '@babel/helper-string-parser': 8.1.5
       '@babel/helper-validator-identifier': 8.1.5
 
-  '@forward-software/qrcodets@1.0.5': {}
+  '@forward-software/qrcodets@1.0.6': {}
 
   '@gulpjs/messages@1.1.0': {}
 
